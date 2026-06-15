@@ -87,7 +87,7 @@ group :development do
   gem 'guard-rspec', '~> 4.7.3', require: false
   gem 'guard-rubocop', '~> 1.5.0'
   gem 'letter_opener', '~> 1.10.0'
-  gem 'rails-erd', '~> 1.7.2'
+  gem 'rails-erd', '~> 2.0.2'
   gem 'htmlbeautifier', '~> 1.4', '>= 1.4.3'
   gem 'state_machines-graphviz', '~> 0.1.0', require: false
   gem 'debug', '>= 1.0.0'
