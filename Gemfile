@@ -43,7 +43,7 @@ gem 'sentry-rails', '~> 5.28.1'
 gem 'ruby-progressbar', '~> 1.13.0'
 
 gem 'csv', '~> 3.3'
-gem 'jbuilder', '~> 2.14.1'
+gem 'jbuilder', '~> 2.15.1'
 gem 'groupdate', '~> 6.7.0'
 
 gem 'faraday', '~> 2.14.1'
